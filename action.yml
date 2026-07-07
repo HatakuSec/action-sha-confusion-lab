@@ -1,5 +1,5 @@
 name: SHA confusion lab
-description: Prints marker for SHA A
+description: Prints marker for SHA B
 runs:
   using: node20
   main: index.js
